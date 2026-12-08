@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semantic HTML</title>
+</head>
+<body>
+
+  <header>
+    <!-- Top area of the page: usually holds the site title, logo, or top bar -->
+    <h1>My Simple Blog</h1>
+    <!-- Main heading of the page -->
+
+    <nav>
+      <!-- Navigation bar: holds links to move around the site -->
+      <a href="https://img.magnific.com/free-vector/house-home-building-cartoon-vector-icon-illustration-building-landmark-icon-isolated-flat_138676-15023.jpg?semt=ais_hybrid&w=740&q=80">Home</a>
+      <!-- Link ("<a>") to a section or page -->
+      <a href="#post">Post</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Main content area of the page (the most important part) -->
+
+    <section id="home">
+      <!-- A group of related content on the page -->
+      <h2>Welcome</h2>
+      <!-- Sub-heading -->
+      <p>
+        <!-- A normal paragraph of text -->
+        This page uses <strong>important</strong> text and <em>emphasized</em> text.
+        <!-- <strong> means important; <em> adds stress/emphasis to a word -->
+      </p>
+    </section>
+
+    <article id="post">
+      <!-- A standalone piece of content, like a blog post or news story -->
+      <h2>First Blog Post</h2>
+      <p>Semantic tags make HTML easier to read for both people and browsers.</p>
+
+      <figure>
+        <!-- Wraps an image or illustration along with its caption -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpYdlmAGrXcauVCAqzwx8IV33XzolX3jzjUm51ku0sPQ&s=10" alt="A desk with a notebook and pen" />
+        <!-- Displays an image; "alt" describes the image if it cannot load -->
+        <figcaption>My study desk</figcaption>
+        <!-- Caption under the image -->
+      </figure>
+    </article>
+
+    <aside id="about">
+      <!-- Side content that is related, like a sidebar or extra tip -->
+      <h2>Quick Tip</h2>
+      <p>Use <code>&lt;main&gt;</code> once per page for your main content.</p>
+      <!-- <code> shows a small snippet of code -->
+    </aside>
+  </main>
+
+  <footer>
+    <!-- Bottom area of the page: usually holds copyright or contact info -->
+    <p>&copy; 2026 My Simple Blog</p>
+  </footer>
+
+</body>
+</html>

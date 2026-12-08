@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+<html lang="en">
+<!-- Root element wrapping the entire HTML page -->
+
+<head>
+  <!-- Holds page settings and info that do not appear directly on the page -->
+  <meta charset="UTF-8" />
+  <!-- Supports standard characters, symbols, and multiple languages -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Makes the layout fit mobile and desktop screens properly -->
+  <title>All Basic HTML Tags</title>
+  <!-- Sets the title shown in the browser tab -->
+</head>
+
+<body>
+  <!-- Holds everything visible on the web page -->
+
+  <!-- 1. HEADINGS & PARAGRAPHS -->
+  <h1>Heading 1 (Largest / Main Title)</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6 (Smallest Heading)</h6>
+
+  <p>This is a normal paragraph of text.</p>
+  <br />
+  <!-- Line break: moves text to the next line -->
+  <hr />
+  <!-- Horizontal line: creates a divider line across the page -->
+
+  <!-- 2. TEXT FORMATTING -->
+  <p>
+    <b>Bold text</b>, <strong>strong (important) text</strong>,
+    <i>italic text</i>, <em>emphasized text</em>,
+    <u>underlined text</u>, <mark>highlighted text</mark>,
+    <small>smaller text</small>, <del>crossed-out text</del>,
+    <ins>inserted/underlined edit</ins>,
+    H<sub>2</sub>O (subscript), and X<sup>2</sup> (superscript).
+  </p>
+
+  <!-- 3. LINKS, IMAGES & MEDIA -->
+  <a href="https://example.com" target="_blank">Visit Example Site</a>
+  <!-- Hyperlink: "href" sets the link address; "target='_blank'" opens a new tab -->
+
+  <img src="sample.jpg" alt="Sample description" width="200" height="120" />
+  <!-- Displays an image; "alt" is backup text if the image fails to load -->
+
+  <!-- 4. LISTS -->
+  <ul>
+    <!-- Bulleted (unordered) list -->
+    <li>Bullet item 1</li>
+    <li>Bullet item 2</li>
+  </ul>
+
+  <ol>
+    <!-- Numbered (ordered) list -->
+    <li>Step 1</li>
+    <li>Step 2</li>
+  </ol>
+
+  <!-- 5. TABLE -->
+  <table border="1">
+    <!-- Creates a table with rows and columns -->
+    <tr>
+      <!-- Table row -->
+      <th>Name</th>
+      <!-- Table header cell (bold/centered by default) -->
+      <th>Role</th>
+    </tr>
+    <tr>
+      <td>Aarav</td>
+      <!-- Table data cell -->
+      <td>Student</td>
+    </tr>
+  </table>
+
+  <!-- 6. FORM & INPUTS -->
+  <form>
+    <!-- Container for user input fields -->
+    <label for="name">Your Name:</label>
+    <!-- Text label linked to an input -->
+    <input id="name" type="text" placeholder="Enter name" />
+    <!-- Input box for typing text -->
+
+    <select>
+      <!-- Dropdown menu -->
+      <option value="html">HTML</option>
+      <!-- Choice inside a dropdown -->
+      <option value="css">CSS</option>
+    </select>
+
+    <textarea rows="3" cols="25" placeholder="Write notes..."></textarea>
+    <!-- Multi-line text box -->
+
+    <button type="submit">Submit</button>
+    <!-- Clickable button -->
+  </form>
+
+  <!-- 7. BASIC LAYOUT & SEMANTIC CONTAINERS -->
+  <header>Top section of page or block</header>
+  <nav>Navigation links area</nav>
+  <main>Main content area</main>
+  <section>Section of related content</section>
+  <article>Standalone post or item</article>
+  <aside>Side note or sidebar</aside>
+  <footer>Bottom section of page or block</footer>
+  <div>Generic block box for grouping elements</div>
+  <span>Generic inline box for styling part of a line</span>
+
+  <!-- TABLES -->
+   <table border="1" cellpadding="8" cellspacing="0">
+  <!-- Table container with visible borders and cell spacing -->
+  <caption>Student Marks List</caption>
+  <!-- Title of the table -->
+
+  <thead>
+    <!-- Header row group -->
+    <tr>
+      <!-- Table row -->
+      <th>Name</th>
+      <!-- Column header -->
+      <th>Roll No.</th>
+      <th>Marks</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <!-- Main data rows -->
+    <tr>
+      <td>Misha</td>
+      <!-- Data cell -->
+      <td>104</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>Kartik</td>
+      <td>101</td>
+      <td>99</td>
+    </tr>
+    <tr>
+      <td>Charu</td>
+      <td>109</td>
+      <td>98</td>
+    </tr>
+    <tr>
+      <td>Krish</td>
+      <td>102</td>
+      <td>97</td>
+    </tr>
+    <tr>
+      <td>Aarav</td>
+      <!-- Added 5th row to include the 5th mark (96) -->
+      <td>107</td>
+      <td>96</td>
+    </tr>
+  </tbody>
+</table>
+<!-- BUTTONS-->
+ <!-- 1. AGE IN SCROLLING (NUMBER SPINNER) WITH LIMIT -->
+<!-- type="number" gives scroll/arrow stepping; "min" and "max" set the allowed range -->
+<label for="age">Age:</label>
+<input
+  type="number"
+  id="age"
+  name="age"
+  min="14"
+  max="22"
+  step="1"
+  value="17"
+  required
+/>
+<!-- "step='1'" increments/decrements by 1; "min" and "max" limit scrolling/typing range -->
+
+<br /><br />
+
+<!-- 2. SUBJECT SELECTION AS MULTIPLE CHOICE (CHECKBOXES) -->
+<!-- Checkboxes allow selecting zero, one, or multiple options independently -->
+<fieldset>
+  <!-- Groups related form controls with a visible caption -->
+  <legend>Select Subjects (Multiple Choice):</legend>
+  <!-- Heading/caption for the fieldset -->
+
+  <label>
+    <input type="checkbox" name="subjects" value="physics" />
+    <!-- Checkbox option; sharing "name='subjects'" groups selected values under one field -->
+    Physics
+  </label>
+  <br />
+
+  <label>
+    <input type="checkbox" name="subjects" value="chemistry" />
+    Chemistry
+  </label>
+  <br />
+
+  <label>
+    <input type="checkbox" name="subjects" value="mathematics" />
+    Mathematics
+  </label>
+  <br />
+
+  <label>
+    <input type="checkbox" name="subjects" value="biology" />
+    Biology
+  </label>
+  <br />
+
+  <label>
+    <input type="checkbox" name="subjects" value="computer_science" />
+    Computer Science
+  </label>
+</fieldset>
+
+<br />
+
+<!-- 3. RADIO BUTTONS FOR CLASS SELECTION (11 OR 12) -->
+<!-- Radio buttons with the same "name" allow only ONE choice at a time -->
+<fieldset>
+  <legend>Select Class:</legend>
+
+  <label>
+    <input type="radio" name="class_level" value="11" required />
+    <!-- Single-select radio button for Class 11 -->
+    Class 11
+  </label>
+  <br />
+
+  <label>
+    <input type="radio" name="class_level" value="12" />
+    <!-- Single-select radio button for Class 12 -->
+    Class 12
+  </label>
+</fieldset>
+
+</body>
+</html>

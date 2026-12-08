@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All HTML List Types</title>
+</head>
+<body>
+
+  <!-- 1. UNORDERED LIST (<ul>) -->
+  <!-- Used when item order does not matter; renders bullet markers by default -->
+  <section>
+    <h2>Unordered List</h2>
+    <ul>
+      <!-- Container for unordered list items -->
+      <li>HTML structure</li>
+      <!-- Individual list item -->
+      <li>CSS styling</li>
+      <li>JavaScript interactivity</li>
+    </ul>
+  </section>
+
+  <!-- 2. ORDERED LIST (<ol>) -->
+  <!-- Used when sequence, ranking, or step order matters; renders numbers/letters by default -->
+  <section>
+    <h2>Ordered List</h2>
+    <ol start="1">
+      <!-- Container for ordered items; "start" sets the starting number -->
+      <li>Open text editor</li>
+      <li>Write HTML markup</li>
+      <li>Save as index.html</li>
+    </ol>
+
+    <!-- Ordered list variations using "type" and "reversed" attributes -->
+    <ol type="A" reversed>
+      <!-- type="A" uses uppercase letters; "reversed" counts down (C, B, A) -->
+      <li>Third item (C)</li>
+      <li>Second item (B)</li>
+      <li>First item (A)</li>
+    </ol>
+
+    <ol type="i">
+      <!-- type="i" uses lowercase Roman numerals (i, ii, iii) -->
+      <li>Introduction</li>
+      <li>Methodology</li>
+      <li>Conclusion</li>
+    </ol>
+  </section>
+
+  <!-- 3. DESCRIPTION / DEFINITION LIST (<dl>, <dt>, <dd>) -->
+  <!-- Used for key-value pairs, glossaries, terms and definitions, or metadata -->
+  <section>
+    <h2>Description List</h2>
+    <dl>
+      <!-- Description list container -->
+      <dt>Semantic HTML</dt>
+      <!-- Description term (the key or term being defined) -->
+      <dd>Markup that conveys the meaning and role of content rather than just its appearance.</dd>
+      <!-- Description details (definition, explanation, or value for the preceding <dt>) -->
+
+      <dt>Accessibility</dt>
+      <dd>Designing web pages so assistive technologies like screen readers can interpret them.</dd>
+      <dd>Supports keyboard navigation, proper contrast, and clear labels.</dd>
+      <!-- Multiple <dd> elements can describe a single <dt> -->
+    </dl>
+  </section>
+
+  <!-- 4. NESTED LISTS -->
+  <!-- Placing a list inside an <li> to represent sub-items or hierarchies -->
+  <section>
+    <h2>Nested Lists</h2>
+    <ul>
+      <li>
+        Frontend Technologies
+        <ol>
+          <!-- Ordered sub-list nested inside a parent <li> -->
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ol>
+      </li>
+      <li>
+        Backend Concepts
+        <ul>
+          <!-- Unordered sub-list nested inside a parent <li> -->
+          <li>APIs</li>
+          <li>Databases</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 5. MENU LIST (<menu>) & AUTOCOMPLETE OPTIONS (<datalist>) -->
+  <!-- <menu> is a semantic alternative to <ul> for interactive toolbars or action lists -->
+  <section>
+    <h2>Menu and Datalist</h2>
+    <menu>
+      <!-- Semantic list for interactive commands/actions -->
+      <li><button type="button">Bold</button></li>
+      <li><button type="button">Italic</button></li>
+    </menu>
+
+    <!-- <datalist> provides a predefined list of suggested values for an <input> -->
+    <label for="browser-choice">Preferred Browser:</label>
+    <input list="browsers" id="browser-choice" name="browser-choice" />
+    <!-- "list" attribute links the input to the <datalist> "id" -->
+    <datalist id="browsers">
+      <!-- Container of option suggestions -->
+      <option value="Chrome">
+      <!-- Defines one selectable suggestion value -->
+      <option value="Firefox">
+      <option value="Edge">
+      <option value="Safari">
+    </datalist>
+  </section>
+
+</body>
+</html>
